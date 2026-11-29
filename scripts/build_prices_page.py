@@ -230,6 +230,7 @@ def build(stations: list[dict], now: datetime) -> str:
 <title>Gas Prices in Princeton, NJ Today ({esc(date_text)}) – Cheapest Stations | GasScout</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{PAGE_URL}">
+<meta property="og:site_name" content="GasScout">
 <meta property="og:title" content="Gas prices in Princeton, NJ today">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{PAGE_URL}">
